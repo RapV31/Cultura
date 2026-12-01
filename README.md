@@ -6,7 +6,7 @@
   <p>
     <code>Cultura</code> •
     <code>Cultural Tech</code> •
-    <a href="https://github.com/RapV31/Cultura/issues"><strong>Issues</strong></a>
+    <a href="[https://github.com/RapV31/Cultura/issues](https://github.com/RapV31/Cultura/issues)"><strong>Issues</strong></a>
   </p>
 
   <p>
@@ -39,7 +39,7 @@ Pastikan perangkat kamu sudah memiliki **Git**, **browser modern**, serta *runti
 
 ```bash
 # 1. Clone repository & masuk ke folder proyek
-git clone [https://github.com/RapV31/Cultura.git](https://github.com/RapV31/Cultura.git)
+git clone https://github.com/RapV31/Cultura.git
 cd Cultura
 
 # 2. Install dependensi (sesuaikan dengan stack proyek kamu)
@@ -52,6 +52,7 @@ cd Cultura
 
 # 3. Jalankan aplikasi (sesuaikan perintah utama proyek)
 # npm run dev / php artisan serve / python app.py
+```
 
 <details>
 <summary><strong>💡 Klik untuk catatan konfigurasi & troubleshooting awal</strong></summary>
@@ -67,6 +68,7 @@ cd Cultura
 ---
 
 ## 📁 Struktur Direktori
+
 ```text
 Cultura/
 ├── Coba Tes/              # Folder pengujian / eksperimen di repository
