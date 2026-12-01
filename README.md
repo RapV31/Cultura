@@ -78,6 +78,6 @@ Cultura/
 ---
 
 ## 👤 Kontribusi & Author
-Dikembangkan oleh [**@RapV31**](https://github.com/RapV31) (dengan dokumentasi oleh **Abdullah Syamil Rasyid** — [@ELcasanova00](https://github.com/ELcasanova00), Mahasiswa Sistem Informasi, Telkom University).
+Dikembangkan oleh [**@RapV31**](https://github.com/RapV31)  **Abdullah Syamil Rasyid** — [@ELcasanova00](https://github.com/ELcasanova00), Mahasiswa Sistem Informasi, Telkom University.
 
 Jika ada saran fitur, perbaikan *bug*, atau penambahan konten budaya, silakan buka **Issue** atau kirimkan **Pull Request** di repository ini.
